@@ -1,4 +1,4 @@
-Developed by Elias Lopes (ealopes@aggies.ncat.edu), Rocklyn Clarke (rclarke2@aggies.ncat.edu), and Bryson Fields (bafields1@aggies.ncat.edu)
+Developed by Elias Lopes (ealopes@aggies.ncat.edu)
 
 The D.R.E.A.M.S. Hub will serve as a place for students, parents, potential patrons, and other interested parties to 
 learn about The D.R.E.A.M.S. Collective. The hub will allow users to do the following:
